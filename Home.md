@@ -1,11 +1,11 @@
 Welcome to the Zen-Flow wiki!
 
-Zen-Flowへようこそ！
+**Zen-Flowへようこそ！**
 
-Zen Flow サービス概要
+## Zen Flow サービス概要
 「Zen Flow」は、BacklogのAPIを活用し、組織内のチーム間連携と業務効率を向上させるためのサービスです。特に、他部署からの依頼チケットの管理や、チーム内でのタスク運用の最適化に焦点を当てています。
 
-Zen Flow の主な機能と目的
+## Zen Flow の主な機能と目的
 1. チーム独自のタスク運用への変換と集約
 Zen Flowの最も重要な機能の一つは、Backlogから受け取った依頼チケットを、サービスを利用するチーム独自のBacklog課題として新規登録し直す点です。
 
